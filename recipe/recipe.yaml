@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: adaptive
-  version: "1.5.4"
-  sha256: 4f0f9f6c595b7b95773551a8c003b2a9bb09f43a0ef4011366f0867298ca6364
+  version: "1.5.5"
+  sha256: 8a993d4416b30466e4d19f95effec5c357daed2629b9ae43bd168e42d1822773
   python_min: "3.11"
 
 package:
